@@ -12,10 +12,10 @@ terraform/terraform.tfvars file containing my_ip = "x.x.x.x/32".
     cd ../terraform && terraform destroy
 ## Screenshots
 
-### Terraform apply: 11 resources created
+### Terraform apply
 ![Terraform apply](screenshots/terraform-apply.png)
 
-### Ansible second run: no changes (idempotent)
+### Ansible recap
 ![Ansible recap](screenshots/ansible-recap.png)
 
 ### Web servers
